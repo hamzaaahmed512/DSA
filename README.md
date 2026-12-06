@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/hamzaaahmed512/DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/hamzaaahmed512/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/hamzaaahmed512/DSA/tree/master/0344-reverse-string) |
 ## Sorting
@@ -131,4 +132,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/hamzaaahmed512/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/hamzaaahmed512/DSA/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/hamzaaahmed512/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
